@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JavaScirpt Modules</title>
+  </head>
+  <body>
+    <h1>JavaScirpt Modules Import and Export</h1>
+    <p id="output"></p>
+    <script type="module">
+    import { fname, lname } from "./person.js";
+        document.getElementById("output").innerHTML=fname+"<br>"+lname;
+    </script>
+  </body>
+</html>

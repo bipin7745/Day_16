@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScirpt HTML DOM Form</title>
+</head>
+<body>
+    <h1>JavaScirpt Validation </h1>
+
+    <form id="myFrom" method="post" onclick="validatefrom()">
+
+        Name:<input type="text" name="textValue">
+        <input type="submit" value="Submit">
+    </form>
+
+    <script>
+        function validatefrom(){
+            let x=document.forms["myFrom"]["textValue"].value;
+            if(x.trim() == ""){
+                alert("Name must be filled out!");
+                return false;
+            }
+        }
+    </script>
+</body>
+</html>

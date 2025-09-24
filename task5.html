@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScirpt HTML DOM</title>
+</head>
+<body>
+    <h1>Finding HTML Elements by Class Name.</h1>
+    <p class="intro1">this is My School</p>
+    <p class="intro2">This My City Name Botad</p>
+    <p id="output"></p>
+    <script>
+        const x=document.querySelectorAll("p.intro1");
+        document.getElementById("output").innerHTML='The first paragraph (index 0) with class="intro" is: ' + x[0].innerHTML;
+    </script>
+</body>
+</html>

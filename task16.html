@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JavaScirpt HTML DOM addEventListener</title>
+  </head>
+  <body>
+    <h1>JavaScirpt addEventListener()</h1>
+    <p>
+      This example uses the addEventListener() method to attach a click event to
+      a button
+    </p>
+    <button id="Output">Try it</button>
+    <script>
+        var x=document.getElementById("Output");
+        x.addEventListener("click",myFunction);
+        x.addEventListener("click",secondFunction);
+        function myFunction()
+        {
+            alert("Hi Hello Sir")
+        }
+        function secondFunction(){
+            alert("There are My Name is Bipin")
+        }
+    </script>
+  </body>
+</html>

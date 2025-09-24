@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JavaScirpt HTML DOM</title>
+  </head>
+  <body>
+    <p>Hello World!</p>
+
+    <p>Hello Norway!</p>
+
+    <p id="output"></p>
+
+    <script>
+      const myCollection = document.getElementsByTagName("p");
+
+      document.getElementById("output").innerHTML = myCollection[1].innerHTML+"<br>"+myCollection.length;
+    </script>
+  </body>
+</html>
